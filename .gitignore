@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+calibration_frames/
+intrinsics.json
+.DS_Store
