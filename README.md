@@ -66,7 +66,7 @@ result.**
   "source": "0",
   "image_width": 1280,
   "image_height": 800,
-  "camera_matrix": [[...]],
+  "camera_matrix": [fx, 0, cx, 0, fy, cy, 0, 0, 1],
   "distortion_coefficients": [...],
   "rmse": 0.31,
   "board": {

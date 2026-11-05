@@ -118,7 +118,7 @@ def _write_output(output_path, source, size, K, D, rms, board_args):
         "source": source,
         "image_width": size[0],
         "image_height": size[1],
-        "camera_matrix": K.tolist(),
+        "camera_matrix": K.flatten().tolist(),
         "distortion_coefficients": D.flatten().tolist(),
         "rmse": float(rms),
         "board": board_args,
